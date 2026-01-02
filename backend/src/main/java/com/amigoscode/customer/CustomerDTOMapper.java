@@ -21,7 +21,7 @@ public class CustomerDTOMapper implements Function<Customer, CustomerDTO> {
                         .map(GrantedAuthority::getAuthority)
                         .collect(Collectors.toList()),
                 customer.getUsername(),
-                customer.getProfileImageId()
+                customer.getProfile_image_id()
         );
     }
 }
